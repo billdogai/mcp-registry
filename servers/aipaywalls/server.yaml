@@ -1,0 +1,17 @@
+name: aipaywalls
+type: remote
+meta:
+  category: payments
+  tags:
+    - paywalls
+    - subscriptions
+    - mobile
+    - ux
+    - remote
+about:
+  title: AIPaywalls
+  description: Search 427+ editable mobile and web paywall templates, extract UX copy and hex palettes, estimate MTR vs MAR subscription platform fees, and plan zero-resubscribe migrations.
+  icon: https://raw.githubusercontent.com/billdogai/aipaywalls-mcp/main/assets/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://aipaywalls.com/mcp
